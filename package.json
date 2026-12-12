@@ -1,0 +1,9 @@
+{
+  "name": "veriburn",
+  "version": "2.0.0",
+  "description": "VeriBurn: offline per-cycle burn verification (backend + dashboard)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.19.2" },
+  "optionalDependencies": { "serialport": "^12.0.0" }
+}
